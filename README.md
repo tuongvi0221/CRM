@@ -22,14 +22,14 @@ Từ khách hàng thô để lên Lead thì với điều kiện là khách hàn
 3.3. Chuyển đổi Lead -> Contact ( Người liên hệ)
 Một Lead nên được chuyển đổi thành Contact khi thỏa một hoặc nhiều điều kiện sau:
 1.  	Xác thực thông tin cá nhân
-o    Họ tên, số điện thoại, email đã được kiểm chứng là có thật.
-o    Không phải data rác hay thông tin không liên hệ được.
+     Họ tên, số điện thoại, email đã được kiểm chứng là có thật.
+     Không phải data rác hay thông tin không liên hệ được.
 2.  	Có nhu cầu cụ thể (Qualified Lead)
-o    Không chỉ “quan tâm chung chung” nữa mà đã nêu rõ cần mua gì, như thế nào, khi nào.
-o    Sales đã trao đổi và xác định đây là khách hàng có tiềm năng giao dịch thật.
+     Không chỉ “quan tâm chung chung” nữa mà đã nêu rõ cần mua gì, như thế nào, khi nào.
+     Sales đã trao đổi và xác định đây là khách hàng có tiềm năng giao dịch thật.
 3.  	Có ngữ cảnh kinh doanh rõ ràng
-o    Đã gắn với một công ty cụ thể (nếu khách hàng B2B).
-o    Hoặc xác định là khách hàng cá nhân (B2C).
+     Đã gắn với một công ty cụ thể (nếu khách hàng B2B).
+     Hoặc xác định là khách hàng cá nhân (B2C).
 
 3.4. Tạo Contact & Company  (Cá nhân có thể thuộc 1 công ty hoặc không. Công ty cũng là 1 dạng khách hàng.)
 Khi đã xác minh, nhân viên tạo mới:
